@@ -1,0 +1,38 @@
+# inPOST Privacy Notice
+
+Effective December 26, 2026
+
+inPOST has no accounts and no ads. Your photos stay on your computer: inPOST never sends photos or their locations to its author, and sends names of files and folders only if you add its log to a problem report.
+
+## What inPOST sends
+
+- Update check. Each time it starts, inPOST asks www.azvenigo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there.
+- Usage statistics, only if you turn them on. They are off to begin with. With them on, the update check also sends how often its features were used since the last time, the dates that covers, and a random ID made for this installation. The ID is not derived from you or your computer.
+
+- Feedback, only when you write some and press Send. It sends what you wrote, your email address if you gave one, inPOST's version and whether it runs on Windows, Linux or macOS. With a problem report you can add inPOST's log, which has names of files and folders in it; that is off unless you turn it on. Feedback is kept to improve inPOST and to answer you, and for nothing else.
+
+As with any internet connection, the server sees your IP address. It isn't kept with your feedback.
+
+inPOST contains no advertising or analytics from other companies, and none of them collect information about you through it. What it sends to www.azvenigo.com is not sold, or shared with others for their own use. It does not follow what you do on other websites or in other programs, so it behaves the same whether or not your browser sends a Do Not Track or Global Privacy Control signal.
+
+No computer or connection is completely secure, which is one reason inPOST sends so little: www.azvenigo.com gets nothing from it but what is listed above.
+
+## Turning statistics on or off
+
+Usage statistics is a switch in Settings, under General, and among the choices in the welcome. Turning it off also deletes the ID and any counts not yet sent from your computer. The update check goes on without them.
+
+## What happens when you ask for it
+
+Clicking a photo's place on the map link opens Google Maps in your browser with that photo's coordinates. Nothing goes to Google until you click. Opening a photo in another program hands it to that program, which has its own privacy terms.
+
+## What inPOST keeps on your computer
+
+Settings, thumbnails, Face-Off rankings, records of what was imported and a log are kept in inPOST's own data folder, shown in Settings under Stored files. You can clear the thumbnails there, or delete everything with Remove inPOST.
+
+## Changes to this notice
+
+If this changes, the new notice comes with the new version of inPOST and is posted on its download page, with a new date at the top. If inPOST starts to send something more, the download page says so.
+
+## Questions
+
+inpost@azvenigo.com
