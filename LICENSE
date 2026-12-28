@@ -50,7 +50,7 @@ inPOST contains software by others, which stays under its own licenses. They are
 
 ## 8. Updates and network use
 
-inPOST checks for a newer version when it starts. It sends usage statistics only if you turn them on, and you can turn them off again in Settings. The privacy notice, in PRIVACY.txt and in inPOST's help, says what is sent. A copy from the Microsoft Store is updated by the Store and doesn't check for a newer version itself.
+inPOST checks for a newer version when it starts. It sends usage statistics only if you turn them on, and you can turn them off again in Settings. The privacy notice, in PRIVACY.txt and in inPOST's help, says what is sent. A copy from the Microsoft Store or from a Linux package is updated by the Store or by your system, and doesn't check for a newer version itself.
 
 The author may change, stop or withdraw inPOST, its updates or its online services at any time, and does not promise support. A later version may come with a later version of this agreement, which then applies to that version.
 
