@@ -1,21 +1,21 @@
 # inPOST Privacy Notice
 
-Effective December 26, 2026
+Effective December 28, 2026
 
 inPOST has no accounts and no ads. Your photos stay on your computer: inPOST never sends photos or their locations to its author, and sends names of files and folders only if you add its log to a problem report.
 
 ## What inPOST sends
 
-- Update check. Each time it starts, inPOST asks www.azvenigo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there.
+- Update check. Each time it starts, inPOST asks www.alexz-photo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there.
 - Usage statistics, only if you turn them on. They are off to begin with. With them on, the update check also sends how often its features were used since the last time, the dates that covers, and a random ID made for this installation. The ID is not derived from you or your computer.
 
 - Feedback, only when you write some and press Send. It sends what you wrote, your email address if you gave one, inPOST's version and whether it runs on Windows, Linux or macOS. With a problem report you can add inPOST's log, which has names of files and folders in it; that is off unless you turn it on. Feedback is kept to improve inPOST and to answer you, and for nothing else.
 
 As with any internet connection, the server sees your IP address. It isn't kept with your feedback.
 
-inPOST contains no advertising or analytics from other companies, and none of them collect information about you through it. What it sends to www.azvenigo.com is not sold, or shared with others for their own use. It does not follow what you do on other websites or in other programs, so it behaves the same whether or not your browser sends a Do Not Track or Global Privacy Control signal.
+inPOST contains no advertising or analytics from other companies, and none of them collect information about you through it. What it sends to www.alexz-photo.com is not sold, or shared with others for their own use. It does not follow what you do on other websites or in other programs, so it behaves the same whether or not your browser sends a Do Not Track or Global Privacy Control signal.
 
-No computer or connection is completely secure, which is one reason inPOST sends so little: www.azvenigo.com gets nothing from it but what is listed above.
+No computer or connection is completely secure, which is one reason inPOST sends so little: www.alexz-photo.com gets nothing from it but what is listed above.
 
 ## Turning statistics on or off
 
