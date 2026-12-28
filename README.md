@@ -33,7 +33,7 @@ It is one file and there is nothing to install. It starts out read-only, so you 
 - Crops, rotates and adjusts photos. Cropping a JPEG does not recompress the rest of it.
 - Uses two or three monitors: `Alt+2` puts the folders and thumbnails on the second one, and `Alt+3` gives each its own.
 - Imports from a card into dated folders, and exports resized JPEGs.
-- Opens JPEG, PNG, GIF, BMP, TGA, HDR, PNM, SVG and PSD, and PDF on Windows. RAW files open in your RAW editor.
+- Opens JPEG, PNG, GIF, BMP, TGA, HDR, PNM, SVG and PSD, and on Windows PDF, and HEIC with Microsoft's HEVC Video Extensions. RAW files are shown by the JPEG inside them, and open in your RAW editor.
 
 `F1` in the app has the guide and every key.
 
