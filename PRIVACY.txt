@@ -6,7 +6,7 @@ inPOST has no accounts and no ads. Your photos stay on your computer: inPOST nev
 
 ## What inPOST sends
 
-- Update check. Each time it starts, inPOST asks www.alexz-photo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there.
+- Update check. Each time it starts, and when you choose Update to latest, inPOST asks www.alexz-photo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there.
 - Usage statistics, only if you turn them on. They are off to begin with. With them on, the update check also sends how often its features were used since the last time, the dates that covers, and a random ID made for this installation. The ID is not derived from you or your computer.
 
 - Feedback, only when you write some and press Send. It sends what you wrote, your email address if you gave one, inPOST's version and whether it runs on Windows, Linux or macOS. With a problem report you can add inPOST's log, which has names of files and folders in it; that is off unless you turn it on. Feedback is kept to improve inPOST and to answer you, and for nothing else.
