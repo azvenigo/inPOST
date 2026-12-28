@@ -27,7 +27,7 @@ Clicking a photo's place on the map link opens Google Maps in your browser with 
 
 ## What inPOST keeps on your computer
 
-Settings, thumbnails, Face-Off rankings, records of what was imported and a log are kept in inPOST's own data folder, shown in Settings under Stored files. You can clear the thumbnails there, or delete everything with Remove inPOST.
+Settings, thumbnails, Face-Off rankings, records of what was imported and a log are kept in inPOST's own data folder, shown in Settings under Cache and Configuration. You can clear the thumbnails there, or delete everything with Remove inPOST.
 
 ## Changes to this notice
 
