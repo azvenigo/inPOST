@@ -26,19 +26,19 @@ There are screenshots on the [inPOST page](https://www.alexz-photo.com/inPOST/).
 
 I have been a professional software engineer and a hobbyist photographer for a long time, and I have a large collection of photos.
 
-The programs I tried were not fast enough for me. I wanted to open a photo instantly, check part of it at 100%, go back to the whole picture and move on to the next, even when the files are very large. I also needed to mark favorites, and the ones to delete, as I went.
+The available photo utilities, both free and very expensive, were just too bulky and just too slow for what I wanted to do. I needed something to help me easily organize my collection and my thoughts. To flip through photos instantly and to switch between looking at them as a whole, and examining the details. And to keep multiple formats of the same image (like RAW, PSD, JPG) grouped as one.
 
-So I designed my own, and I have been using it and adding to it for years.
+So over the years I've built up the functionality and iterated and iterated and iterated until I got to something that really worked. And I want to share it. So here it is, a tool for your work after a shoot.... inPOST.
 
 ## How I use it
 
-I usually come back with 500 to 1,000 photos.
+I'll usually come out of a photo session with 1k or more captures.
 
-1. I go through everything and mark the ones with problems for deletion: focus, composition, exposure, awkward expressions. That removes about half.
-2. I go through again and mark the ones with potential as favorites. When several are similar, I pick the best. That leaves 40 or 50.
-3. I run Face-Off. It shows two of them at a time and I choose the better one. The photos are ranked the way chess players are.
-4. I open the RAW files of the top ones and retouch them in another editor.
-5. I export copies to share. By then I am down to the best 10 or 20.
+1. I quickly cull the losers so I don't waste any more time.
+2. I choose my favorites.
+3. I face off random shots against each other to rank the best.
+4. Then I pick my 20-30 photos that are worth my time to retouch.
+5. And finally I'll export versions for my sites, social media and print.
 
 ## What's the catch?
 
@@ -46,7 +46,9 @@ No catch. I have a passion for software, design and photography and want to shar
 
 ## Price
 
-Free for personal use, and for schools and registered non-profits. If you like it, you can [leave a tip](https://ko-fi.com/azvenigo).
+Free for personal use, and for schools and registered non-profits.
+
+I believe in small, elegant utilities that do one thing very well. I found those last me the longest. If you find inPOST useful, please consider [contributing](https://ko-fi.com/azvenigo) to show your appreciation and to help contribute to its ongoing development.
 
 For business, including paid work by freelancers, it is $29 once per person. Try it for 30 days first, then [buy a license](https://buy.polar.sh/polar_cl_qw05Cu0VNvXzYjyjgJMRFJMp0Beg7NTrEFSzl2HDnBk).
 
