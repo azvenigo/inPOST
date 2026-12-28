@@ -1,6 +1,6 @@
 # inPOST License Agreement
 
-Version 1.1, December 25, 2026
+Version 1.2, December 28, 2026
 
 Copyright (c) 2022-2026 Alex Zvenigorodsky. All rights reserved.
 
@@ -39,7 +39,7 @@ Contributions are voluntary. They support development and buy nothing: they are 
 You may not:
 
 - sell, rent, lend or sublicense inPOST, or offer it to others as a service;
-- pass on copies of it, or host it for download, without the author's written permission, which you can ask for at inpost@azvenigo.com (linking to the official download page is welcome);
+- pass on copies of it, or host it for download, without the author's written permission, which you can ask for at inpost@azvenigo.com (linking to the official download page is welcome). The copy the author has put in the Microsoft Store may be downloaded from there and is distributed by Microsoft;
 - change it, repackage it or bundle it with other products;
 - remove or change its copyright, license or other notices;
 - decompile, disassemble or otherwise reverse engineer it, except where the law or the license of a third-party part gives you that right regardless of this agreement.
@@ -50,7 +50,7 @@ inPOST contains software by others, which stays under its own licenses. They are
 
 ## 8. Updates and network use
 
-inPOST checks for a newer version when it starts. It sends usage statistics only if you turn them on, and you can turn them off again in Settings. The privacy notice, in PRIVACY.txt and in inPOST's help, says what is sent.
+inPOST checks for a newer version when it starts. It sends usage statistics only if you turn them on, and you can turn them off again in Settings. The privacy notice, in PRIVACY.txt and in inPOST's help, says what is sent. A copy from the Microsoft Store is updated by the Store and doesn't check for a newer version itself.
 
 The author may change, stop or withdraw inPOST, its updates or its online services at any time, and does not promise support. A later version may come with a later version of this agreement, which then applies to that version.
 
