@@ -1,13 +1,13 @@
 # inPOST Privacy Notice
 
-Effective December 28, 2026
+Effective December 29, 2026
 
 inPOST has no accounts and no ads. Your photos stay on your computer: inPOST never sends photos or their locations to its author, and sends names of files and folders only if you add its log to a problem report.
 
 ## What inPOST sends
 
-- Update check. Each time it starts, and when you choose Update to latest, inPOST asks www.alexz-photo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there. A copy from the Microsoft Store or from a Linux package doesn't make this check; the Store or your system's updates take care of it.
-- Usage statistics, only if you turn them on. They are off to begin with. With them on, the update check also sends how often its features were used since the last time, the dates that covers, and a random ID made for this installation. The ID is not derived from you or your computer. In a copy from the Microsoft Store or from a Linux package they are sent when inPOST starts, with its version and system, only if you turned them on.
+- Update check. Each time it starts, and when you choose Check for Updates or Update to version in the Help menu, or an update button, inPOST asks www.alexz-photo.com whether there is a newer version. It sends its own version and whether it runs on Windows, Linux or macOS. If you choose to update, it downloads the new version from there. A copy from the Microsoft Store or from a Linux package doesn't make this check; the Store or your system's updates take care of it.
+- Anonymous metrics, only if you choose to share them. The welcome asks, and nothing is sent until you say yes. With them on, the update check also sends how often its features were used since the last time, the dates that covers, and a random ID made for this installation. The ID is not derived from you or your computer. In a copy from the Microsoft Store or from a Linux package they are sent when inPOST starts, with its version and system, only if you turned them on.
 
 - Feedback, only when you write some and press Send. It sends what you wrote, your email address if you gave one, inPOST's version and whether it runs on Windows, Linux or macOS. With a problem report you can add inPOST's log, which has names of files and folders in it; that is off unless you turn it on. Feedback is kept to improve inPOST and to answer you, and for nothing else.
 
@@ -17,9 +17,9 @@ inPOST contains no advertising or analytics from other companies, and none of th
 
 No computer or connection is completely secure, which is one reason inPOST sends so little: www.alexz-photo.com gets nothing from it but what is listed above.
 
-## Turning statistics on or off
+## Turning anonymous metrics on or off
 
-Usage statistics is a switch in Settings, under General, and among the choices in the welcome. Turning it off also deletes the ID and any counts not yet sent from your computer. The update check goes on without them.
+Anonymous metrics is a switch in Settings, under General, and one of the choices in the welcome. Turning it off also deletes the ID and any counts not yet sent from your computer. The update check goes on without them.
 
 ## What happens when you ask for it
 

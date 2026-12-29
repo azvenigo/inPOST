@@ -8,14 +8,14 @@ A lightning fast photo viewer and organizer that works anywhere.
 
 Free for personal use. No ads, no time limits, no installation, no accounts and no strings.
 
-There are screenshots on the [inPOST page](https://www.alexz-photo.com/inPOST/). How to start it on each system is in [help and questions](https://www.alexz-photo.com/inPOST/help.html). The Windows and Linux files are also under [Releases](https://github.com/azvenigo/inPOST/releases/latest) here.
+There are screenshots on the [inPOST page](https://www.alexz-photo.com/inPOST/). How to start it on each system is in [help and questions](https://www.alexz-photo.com/inPOST/help.html). The files are also under [Releases](https://github.com/azvenigo/inPOST/releases/latest) here.
 
 - **Extremely fast.** The next photos are already loaded, so there is no wait between them. A right-click zooms to 100% where the mouse is, and another goes back.
 - **Compact, self-contained and portable.** One file of about 10 MB. Put it where you like and run it.
 - **Works on Windows, Linux and Mac.**
 - **Supports one, two and three monitors.**
 - **Safe and secure, with read-only mode and undo.** It starts out read-only, so you can look around before it may move or change anything.
-- **Private.** No registration, and usage statistics are off unless you turn them on. Your photos stay on your computer.
+- **Private.** No registration, and anonymous metrics are sent only if you choose to share them. Your photos stay on your computer.
 - **Works with multiple image formats.** JPEG, PNG, Photoshop, RAW, HEIC, GIF, BMP, TGA, HDR, PNM and SVG. [What works where](https://www.alexz-photo.com/inPOST/help.html#formats)
 - **Supports multiple versions of an image.** The RAW, JPEG and Photoshop files of a photo stay together as one.
 - **Works with your photo editor.** Open a photo or its RAW file in the editor you already use. The finished version is kept with the original.

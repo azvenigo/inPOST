@@ -237,7 +237,7 @@ Legal Terms
 
 ## mio (MIT)
 
-Source files are in ZLibraries/Common/mio and external/ZAppFrame/external/mio.
+Source files are in ZLibraries/external/mio and external/ZAppFrame/external/mio.
 
 Copyright 2017 https://github.com/mandreyel
 
@@ -745,7 +745,7 @@ subject to the following restrictions:
 
 ## zlib
 
-Source files are in ZLibraries/Common/zlib. Used by both projects.
+Source files are in ZLibraries/external/zlib. Used by both projects.
 
 Copyright notice:
 
@@ -772,7 +772,7 @@ Copyright notice:
 
 ## JSON for Modern C++ (MIT)
 
-Source files are in ZLibraries/Common/json/json.hpp. Includes the notices from the bundled header.
+Source files are in ZLibraries/external/json/json.hpp. Includes the notices from the bundled header.
 
 Copyright (c) 2013-2022 Niels Lohmann <https://nlohmann.me>
 Copyright (c) 2016-2021 Evan Nemerson <evan@nemerson.com>
@@ -800,7 +800,7 @@ SOFTWARE.
 
 ## stb (MIT option)
 
-See ZLibraries/Common/stb and the copies under source/plutovg-stb-*.h in PlutoVG.
+See ZLibraries/external/stb and the copies under source/plutovg-stb-*.h in PlutoVG.
 Applies to stb_image, stb_image_write, and stb_truetype. The upstream headers also offer a public-domain alternative.
 
 ALTERNATIVE A - MIT License
@@ -823,7 +823,7 @@ SOFTWARE.
 
 ## EasyEXIF (BSD 2-Clause)
 
-Source files are in ZLibraries/Common/easyexif/exif.h and exif.cpp.
+Source files are in ZLibraries/external/easyexif/exif.h and exif.cpp.
 
 Copyright (c) 2010-2015 Mayank Lahiri
   mlahiri@gmail.com
@@ -993,7 +993,7 @@ Author:  Owen Taylor, Red Hat, Inc.
 
 ## Code adapted from Kui Wang's sha256 (Apache 2.0) [Linux, macOS]
 
-The source file is ZLibraries/Common/zhelpers/sha.cpp. ZAppFrame's SDL build compiles it.
+The source file is ZLibraries/zhelpers/sha.cpp. ZAppFrame's SDL build compiles it.
 The non-intrinsic implementation was adapted for ZLibraries from https://github.com/wangkui0508/sha256.
 Upstream credits B-Con/crypto-algorithms and noloader/SHA-Intrinsics. See their acknowledgments in the upstream README.
 
@@ -1228,7 +1228,7 @@ SOFTWARE.
 
 ## sse2neon (MIT) [macOS]
 
-Source files are in ZLibraries/Common/sse2neon.
+Source files are in ZLibraries/external/sse2neon.
 
 sse2neon is freely redistributable under the MIT License.
 
